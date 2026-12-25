@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "mindrally/skills/electron-development",
     "subpath": "electron-development",
-    "branch": null
+    "branch": null,
+    "revision": "7682ca77710e0971eab4e0ae5dddfa281aea0ba5"
   }
 }

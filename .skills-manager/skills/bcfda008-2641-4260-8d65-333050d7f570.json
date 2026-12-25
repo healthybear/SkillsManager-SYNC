@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "claude-office-skills/skills/weekly-report",
     "subpath": "weekly-report",
-    "branch": null
+    "branch": null,
+    "revision": "9c4c7d5cd2813a8936bf2c9fdb174ea883b85a11"
   }
 }

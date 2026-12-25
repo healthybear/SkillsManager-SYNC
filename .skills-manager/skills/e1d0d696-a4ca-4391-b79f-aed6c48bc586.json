@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "obra/superpowers/using-git-worktrees",
     "subpath": "skills/using-git-worktrees",
-    "branch": null
+    "branch": null,
+    "revision": "22f0b463e7a5e579904dd6211a520321035526f7"
   }
 }

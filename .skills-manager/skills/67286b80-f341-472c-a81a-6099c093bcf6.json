@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "plinde/claude-plugins/pandoc",
     "subpath": "pandoc",
-    "branch": null
+    "branch": null,
+    "revision": "31d9ad17e3736c9929dc17b44ec44ef2ea1c419c"
   }
 }

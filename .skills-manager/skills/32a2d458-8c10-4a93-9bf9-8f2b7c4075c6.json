@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "alinaqi/claude-bootstrap/android-kotlin",
     "subpath": "skills/android-kotlin",
-    "branch": null
+    "branch": null,
+    "revision": "8b02956288b185d1979e1e8877a0afe437cffa9a"
   }
 }

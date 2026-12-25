@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "getsentry/skills/security-review",
     "subpath": "skills/security-review",
-    "branch": null
+    "branch": null,
+    "revision": "6bc9c0e69772c3511c424a063e78f396566927dd"
   }
 }

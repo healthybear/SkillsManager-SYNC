@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "obra/superpowers/brainstorming",
     "subpath": "skills/brainstorming",
-    "branch": null
+    "branch": null,
+    "revision": "b36e0829c6d0140e93cfef2ca599b1b07d4a7797"
   }
 }

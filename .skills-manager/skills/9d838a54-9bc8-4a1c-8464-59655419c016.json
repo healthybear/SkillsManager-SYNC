@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "antfu/skills/vitest",
     "subpath": "skills/vitest",
-    "branch": null
+    "branch": null,
+    "revision": "33347c73b1227a4e15ee653fc4d617ac2e820b86"
   }
 }

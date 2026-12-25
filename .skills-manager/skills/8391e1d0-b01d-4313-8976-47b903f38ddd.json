@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "antfu/skills/turborepo",
     "subpath": "skills/turborepo",
-    "branch": null
+    "branch": null,
+    "revision": "a74f281a27dadc02397bc1a174b0f2c97531b6ae"
   }
 }

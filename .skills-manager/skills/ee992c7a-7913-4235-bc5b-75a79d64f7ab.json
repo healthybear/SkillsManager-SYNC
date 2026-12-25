@@ -11,6 +11,7 @@
     "type": "skillssh",
     "ref": "teachingai/full-stack-skills/ant-design-vue",
     "subpath": null,
-    "branch": null
+    "branch": null,
+    "revision": "48d3203f2b80958a3f832ca773a78fc7b420deb1"
   }
 }
